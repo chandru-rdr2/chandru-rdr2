@@ -14,7 +14,7 @@
 class Kishore:
     def __init__(self):
         self.name = "E. Kishore"
-        self.location = "Avadi, Tamil Nadu, India"
+        self.location = "Trichy, Tamil Nadu, India"
         self.degree = "B.Tech - AI & Machine Learning"
         self.stack = [
             "Python", "Scikit-learn", "FastAPI",
